@@ -1,0 +1,92 @@
+.App {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #132238;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #3a4b63;
+}
+
+.filters {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  border: 1px solid #b9c8dc;
+  background: #ffffff;
+  color: #19304b;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filters button:hover {
+  border-color: #6c8bb0;
+}
+
+.filters button.active {
+  background: #19304b;
+  color: #ffffff;
+  border-color: #19304b;
+}
+
+.grid {
+  margin-top: 22px;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d7e0eb;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(25, 48, 75, 0.06);
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 6px 0;
+}
+
+.in-stock {
+  color: #0e7a3e;
+  font-weight: 600;
+}
+
+.out-of-stock {
+  color: #b42318;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 24px 14px 34px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}

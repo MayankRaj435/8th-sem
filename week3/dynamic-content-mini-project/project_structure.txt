@@ -1,0 +1,13 @@
+Project Structure (Create React App)
+
+- dynamic-content-mini-project/
+  - node_modules/ (installed dependencies)
+  - public/ (static files and html template)
+  - src/ (React source code)
+    - App.js (main component for this assignment)
+    - App.css (component styling)
+    - index.js (entry point)
+  - package.json (project metadata and scripts)
+  - package-lock.json (exact dependency tree)
+  - .gitignore (ignored files for git)
+  - README.md (project instructions)
